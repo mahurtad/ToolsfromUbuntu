@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+reportes_generados/*
+!reportes_generados/.gitkeep
